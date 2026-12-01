@@ -1,8 +1,7 @@
-# DSA-Python-Journey
-started: 15 June 2026
+# Python Skills
 
 Learning:
-- Python DSA
+- Python 
 - SWE skills
 
 Daily practice + projects  
